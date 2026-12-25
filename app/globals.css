@@ -460,12 +460,10 @@ html, body {
   font-weight: 600;
 }
 .spec-callout { position: sticky; top: 100px; }
-.spec-callout .ascii {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  line-height: 1.1;
+.spec-callout .spec-lock {
+  display: block;
+  margin-inline: auto;
   color: var(--site-amber);
-  white-space: pre;
   margin-bottom: 24px;
   opacity: 0.85;
 }
