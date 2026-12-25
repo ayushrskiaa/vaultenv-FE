@@ -237,15 +237,20 @@ export default function Home() {
               </tbody>
             </table>
             <div className="spec-callout">
-              <pre className="ascii">{`    ┌──────────┐
-    │  ╭────╮  │
-    │  │    │  │
-   ╭┴──┴────┴──┴╮
-   │            │
-   │     ●      │
-   │     │      │
-   │            │
-   ╰────────────╯`}</pre>
+              <svg
+                className="spec-lock"
+                width="90"
+                height="108"
+                viewBox="0 0 90 108"
+                fill="none"
+                stroke="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M9 41V1H81V41 M29 41V19Q29 15 33 15H57Q61 15 61 19V41" />
+                <rect x="1" y="41" width="88" height="66" rx="4" />
+                <circle cx="45" cy="65" r="2.5" fill="currentColor" />
+                <path d="M45 65V83" />
+              </svg>
               <p>If your machine is stolen powered-off, <strong>the keyring is empty</strong>. The vault file alone is unreadable. There is no password recovery — only re-init.</p>
             </div>
           </div>
